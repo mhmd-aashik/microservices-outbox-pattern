@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.*.local
+
+# Logs and OS files
+*.log
+*.tsbuildinfo
+.DS_Store
