@@ -30,6 +30,7 @@ async function bootstrap(): Promise<void> {
     flattenParams: true,
   });
   const app = await NestFactory.create(AppModule, { logger });
+  app.enableShutdownHooks();
 
   await app.listen(port);
   logger.log('Service started', {
